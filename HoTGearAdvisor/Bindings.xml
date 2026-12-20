@@ -1,0 +1,5 @@
+<Bindings>
+  <Binding name="HOTGEARADVISOR_CAPTURE" header="HOTGEARADVISOR">
+    HoTGearAdvisor_Capture()
+  </Binding>
+</Bindings>

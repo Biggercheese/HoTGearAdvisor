@@ -1,0 +1,8 @@
+## Interface: 30300
+## Title: HoT Gear Advisor
+## Notes: Universal read-only build-profile loot filter, rarity-relative natural roll quality, gold bases, bag overlays and text exports.
+## Version: 1.4.7
+## OptionalDeps: HoT_StatWeights, HoTStatWeights
+## SavedVariablesPerCharacter: HoTGearAdvisorDB
+UniversalProfiles.lua
+HoTGearAdvisor.lua
